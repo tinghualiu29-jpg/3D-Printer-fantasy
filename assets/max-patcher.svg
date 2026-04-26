@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title">
+  <title>Max patch placeholder</title>
+  <defs>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#2563eb" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="600" rx="28" fill="url(#g2)" />
+  <rect x="80" y="110" width="300" height="120" rx="18" fill="#111827" stroke="#93c5fd" stroke-width="3" />
+  <rect x="520" y="110" width="260" height="120" rx="18" fill="#111827" stroke="#93c5fd" stroke-width="3" />
+  <rect x="300" y="320" width="300" height="120" rx="18" fill="#111827" stroke="#93c5fd" stroke-width="3" />
+  <line x1="280" y1="170" x2="520" y2="170" stroke="#93c5fd" stroke-width="6" stroke-linecap="round" />
+  <line x1="440" y1="230" x2="440" y2="320" stroke="#93c5fd" stroke-width="6" stroke-linecap="round" />
+  <text x="230" y="170" fill="#e2e8f0" font-size="22" font-weight="600">Audio Input</text>
+  <text x="640" y="170" fill="#e2e8f0" font-size="22" font-weight="600">Effect Chain</text>
+  <text x="450" y="380" fill="#e2e8f0" font-size="22" font-weight="600">Mix Output</text>
+  <text x="450" y="520" text-anchor="middle" fill="#c7d2fe" font-size="24">Max Patch Screenshot</text>
+</svg>
